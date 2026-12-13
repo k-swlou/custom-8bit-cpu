@@ -23,5 +23,5 @@ A custom **8-bit Harvard-architecture CPU** (`1,095` components, `575` wires) de
 
 ## How to Run
 1. Open [Digital](https://github.com/hneemann/Digital).
-2. Load `DigLo69_Project-6933036121-2460839.dig`.
+2. Load cpuProject.dig.
 3. Run the 26 built-in `Testcase` blocks (`01_P01T01` – `26_P13T02`) via **Simulation → Run Tests**.
